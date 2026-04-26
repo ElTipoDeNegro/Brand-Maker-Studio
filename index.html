@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand Maker Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="logo-container">
+                <!-- SVG embedded directly to change white text to dark -->
+                <svg id="main-logo" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 542.24 83.99">
+                    <style>
+                        .svg-text {
+                            fill: #281450;
+                        }
+
+                        /* Changed from #fff to deep purple */
+                        .svg-sub {
+                            fill: #281450;
+                        }
+
+                        .svg-accent {
+                            fill: #8cff19;
+                        }
+                    </style>
+                    <g id="Capa_1-2" data-name="Capa 1">
+                        <g>
+                            <path class="svg-accent"
+                                d="m68.91,8.74l-24.03,6.01L52.75.96c.28-.49-.17-1.08-.72-.94L.47,13.9c-.68.18-.61,1.17.09,1.25l14.05,1.76-8.28,26.91c-.15.5.32.96.81.8l11.79-3.93-12.14,42.48c-.19.67.66,1.12,1.11.59L69.55,9.78c.4-.48-.05-1.18-.65-1.03ZM23.46,52.62l8.45-22.74-12.97,4.32,6.48-17.29,12.97-4.32-6.48,12.97,19.06-6.48-27.51,33.55Z" />
+                            <g>
+                                <g>
+                                    <path class="svg-text"
+                                        d="m77.66,47.83c-.66,4.72-3.91,8.16-10.26,8.16h-25.6l3.93-28h24.64c6.36,0,7.86,3.24,7.28,7.36-.28,1.96-1.35,3.88-2.96,5.44,2.19,1.48,3.43,3.8,2.97,7.04Zm-26.27-8.84h14.88c1.92,0,3.68,0,4.09-2.92s-1.36-2.88-3.31-2.88h-14.84l-.82,5.8Zm19.12,8.48c.42-2.96-1.34-2.96-3.26-2.96h-16.64l-.83,5.92h16.64c1.92,0,3.68,0,4.09-2.96Z" />
+                                    <path class="svg-text"
+                                        d="m107.62,47.67l3.99,8.32h-8.48l-3.47-7.48h-11.6l-1.05,7.48h-7.2l3.93-28h22c6.36,0,10.15,4.04,9.27,10.28-.64,4.56-3.43,7.92-7.4,9.4Zm-18.71-5.2h12.8c2.16,0,5.52,0,6.11-4.2s-2.76-4.24-4.92-4.24h-12.8l-1.19,8.44Z" />
+                                    <path class="svg-text"
+                                        d="m142.88,50.03h-16.76l-3.84,5.96h-7.92l18.37-28h9.72l10.54,28h-7.96l-2.16-5.96Zm-1.93-5.36l-4.08-11.36-7.32,11.36h11.4Z" />
+                                    <path class="svg-text"
+                                        d="m195.56,28l-3.93,28h-9.8l-16.13-21-2.95,21h-7.2l3.93-28h9.76l16.16,21.04,2.96-21.04h7.2Z" />
+                                    <path class="svg-text"
+                                        d="m231.75,41.99c-1.34,9.52-8.33,14-15.56,14h-20.32l3.93-28h20.32c7.24,0,12.97,4.48,11.63,14Zm-7.2,0c.96-6.8-2.56-7.96-8-7.96h-10.4l-2.24,15.92h10.4c5.44,0,9.28-1.16,10.24-7.96Z" />
+                                </g>
+                                <g>
+                                    <path class="svg-text"
+                                        d="m281.85,55.99h-7.2l2.7-19.2-14.34,19.2h-5.2l-8.94-19.2-2.7,19.2h-7.2l3.93-28h9.72l8.94,19.76,14.49-19.76h9.72l-3.93,28Z" />
+                                    <path class="svg-text"
+                                        d="m312.91,50.03h-16.76l-3.84,5.96h-7.92l18.37-28h9.72l10.54,28h-7.96l-2.16-5.96Zm-1.93-5.36l-4.08-11.36-7.32,11.36h11.4Z" />
+                                    <path class="svg-text"
+                                        d="m348.89,40.43l14.77,15.56h-9.96l-10.68-11.64-9.48,6.28-.75,5.36h-7.2l3.93-28h7.2l-2.04,14.52,22-14.52h10.92l-18.71,12.44Z" />
+                                    <path class="svg-text"
+                                        d="m376.54,33.71l-.8,5.68h22.4l-.73,5.2h-22.4l-.8,5.68h22.4l-.8,5.72h-29.59l3.93-28h29.59l-.8,5.72h-22.4Z" />
+                                    <path class="svg-text"
+                                        d="m427.56,47.67l3.99,8.32h-8.48l-3.47-7.48h-11.6l-1.05,7.48h-7.2l3.93-28h22c6.36,0,10.15,4.04,9.27,10.28-.64,4.56-3.43,7.92-7.4,9.4Zm-18.71-5.2h12.8c2.16,0,5.52,0,6.11-4.2s-2.76-4.24-4.92-4.24h-12.8l-1.19,8.44Z" />
+                                </g>
+                            </g>
+                            <g>
+                                <polygon class="svg-accent"
+                                    points="537.7 58.07 439.12 58.01 443.66 25.91 542.24 25.98 537.7 58.07" />
+                                <g>
+                                    <path class="svg-sub"
+                                        d="m457.45,51.09c-1.23,0-2.29-.13-3.19-.39-1.62-.65-2.16-1.17-.54-.52-.9-1.16-1.06-1.92-.17-.76-.14-1.63.07-2.61l1.98-.33c-.24,1.04-.21,1.9.09,2.57.3.68.85,1.18,1.64,1.52.79.33,1.78.5,2.95.5,1.13,0,2.11-.13,2.92-.4.81-.27,1.46-.65,1.94-1.15.48-.5.76-1.07.85-1.72.1-.74-.05-1.32-.45-1.74-.4-.42-.97-.74-1.69-.96-.73-.22-1.52-.43-2.38-.61-.84-.19-1.67-.39-2.49-.61s-1.55-.52-2.18-.91c-.64-.38-1.12-.88-1.45-1.49-.33-.61-.43-1.4-.29-2.36.15-1.07.56-2,1.23-2.78.67-.78,1.52-1.38,2.57-1.81,1.04-.43,2.22-.64,3.52-.64,1.3,0,2.45.21,3.43.61.98.41,1.73,1.03,2.25,1.85.52.83.7,1.86.54,3.1l-2.1.42c.1-.69.06-1.29-.1-1.82-.16-.53-.44-.97-.83-1.32-.39-.35-.89-.62-1.48-.79-.59-.18-1.25-.26-1.99-.27-.87,0-1.66.14-2.38.42s-1.31.66-1.76,1.15c-.46.49-.73,1.07-.83,1.74-.12.82.07,1.45.56,1.89.49.45,1.14.79,1.98,1.04.83.25,1.73.48,2.68.68.79.19,1.55.39,2.28.61.73.22,1.38.52,1.94.89.56.37.98.85,1.26,1.45.27.59.35,1.35.22,2.28-.14,1.02-.54,1.91-1.19,2.68-.65.77-1.54,1.36-2.69,1.78-1.15.42-2.54.62-4.18.62Z" />
+                                    <path class="svg-sub"
+                                        d="m473.03,51.04c-1.27,0-2.16-.34-2.68-1.03-.52-.69-.68-1.71-.49-3.06l1.23-8.73h-2.21s.25-1.78.25-1.78h1.33c.43,0,.76-.08.98-.24.22-.16.38-.42.47-.79l.56-2.2h1.33s-.46,3.23-.46,3.23h4.37s-.26,1.81-.26,1.81h-4.37s-1.23,8.7-1.23,8.7c-.11.76,0,1.31.31,1.65.31.34.8.52,1.46.52.36,0,.74-.05,1.16-.15.41-.1.86-.31,1.34-.62l-.3,2.14c-.56.19-1.07.32-1.53.42-.47.09-.89.14-1.27.14Z" />
+                                    <path class="svg-sub"
+                                        d="m483.38,51.11c-1.59,0-2.72-.54-3.39-1.63-.67-1.09-.85-2.71-.54-4.88l1.15-8.15h2.13s-1.13,8.01-1.13,8.01c-.23,1.61-.14,2.81.26,3.6.4.79,1.16,1.18,2.27,1.18.6,0,1.17-.15,1.71-.44s1.03-.71,1.48-1.24c.45-.53.85-1.16,1.2-1.9.35-.74.65-1.56.88-2.45l.95-6.76h2.07s-1.17,8.29-1.17,8.29l-.85,6.03h-1.96s.97-4.64.97-4.64h-.43c-.37,1.15-.84,2.09-1.4,2.82-.57.73-1.21,1.27-1.92,1.62-.71.35-1.47.53-2.29.53Z" />
+                                    <path class="svg-sub"
+                                        d="m499.88,51.12c-1.27,0-2.29-.33-3.07-.98-.78-.65-1.31-1.53-1.6-2.66-.29-1.12-.33-2.4-.12-3.85.2-1.43.6-2.71,1.21-3.85.6-1.14,1.39-2.03,2.35-2.68s2.07-.97,3.31-.97c1.06,0,1.89.23,2.5.68.61.46,1.06,1.03,1.35,1.71.29.69.48,1.4.56,2.14h.45c0-.52,0-1.07,0-1.67,0-.59.03-1.18.07-1.77.04-.58.09-1.11.15-1.57l.59-4.2h2.1s-1.73,12.23-1.73,12.23l-1,7.09h-1.96s.73-3.75.73-3.75h-.43c-.33.74-.74,1.42-1.24,2.04-.49.62-1.09,1.12-1.78,1.49-.7.37-1.51.55-2.46.55Zm.57-1.83c.72,0,1.39-.17,2.01-.51.62-.34,1.18-.78,1.67-1.32.49-.54.89-1.12,1.18-1.75.3-.63.49-1.24.57-1.83l.04-.28c.06-.39.07-.83.03-1.32-.03-.49-.14-.98-.3-1.47-.17-.49-.4-.95-.71-1.38-.31-.43-.69-.76-1.15-1.02-.46-.25-1.01-.38-1.65-.38-.91,0-1.7.25-2.39.75-.69.5-1.24,1.18-1.66,2.04-.42.86-.71,1.84-.87,2.93-.16,1.11-.14,2.08.06,2.91.2.83.56,1.47,1.1,1.93s1.22.7,2.06.7Z" />
+                                    <path class="svg-sub"
+                                        d="m514.83,33.86c-.53,0-.91-.11-1.15-.32-.23-.21-.32-.53-.26-.96.06-.41.23-.72.53-.94.3-.22.7-.33,1.21-.33.53,0,.92.11,1.16.32.24.21.34.53.28.96-.06.43-.24.75-.55.96-.3.21-.71.32-1.22.32Zm-3.44,16.93l2.02-14.32h2.1s-2.02,14.32-2.02,14.32h-2.1Z" />
+                                    <path class="svg-sub"
+                                        d="m523.97,51.13c-1.38,0-2.55-.3-3.52-.91-.96-.6-1.66-1.47-2.07-2.59-.42-1.12-.51-2.48-.29-4.07.24-1.67.74-3.05,1.51-4.14.77-1.09,1.71-1.91,2.83-2.46,1.12-.55,2.31-.82,3.57-.82,1.3,0,2.44.29,3.41.88.97.58,1.68,1.44,2.13,2.56.46,1.12.57,2.5.34,4.13-.23,1.63-.73,3-1.49,4.1-.76,1.1-1.7,1.93-2.82,2.49-1.12.56-2.32.83-3.6.83Zm.34-1.78c.96,0,1.83-.23,2.59-.69.76-.46,1.39-1.12,1.89-1.96.5-.84.83-1.83.99-2.96.16-1.17.11-2.18-.17-3.04-.28-.86-.74-1.53-1.4-2-.66-.47-1.5-.71-2.52-.71-.95,0-1.8.22-2.56.65-.76.44-1.4,1.07-1.91,1.89-.51.82-.85,1.82-1.02,2.99-.25,1.8-.01,3.22.73,4.27.74,1.05,1.87,1.57,3.38,1.57Z" />
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-btn active" data-target="projects">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Proyectos</span>
+                </button>
+                <button class="nav-btn" data-target="laboratory">
+                    <i class="fa-solid fa-flask"></i>
+                    <span>Laboratorio</span>
+                </button>
+                <button class="nav-btn" data-target="finances">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Finanzas</span>
+                </button>
+                <button class="nav-btn" data-target="services">
+                    <i class="fa-solid fa-concierge-bell"></i>
+                    <span>Servicios</span>
+                </button>
+                <button class="nav-btn" data-target="brands">
+                    <i class="fa-solid fa-tags"></i>
+                    <span>Marcas</span>
+                </button>
+                <button class="nav-btn" data-target="clients">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Clientes</span>
+                </button>
+                <button class="nav-btn" data-target="workers">
+                    <i class="fa-solid fa-people-group"></i>
+                    <span>Equipo</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="nav-btn" data-target="settings">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Configuración</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Projects View -->
+            <section id="projects" class="view-section active">
+                <header class="section-header">
+                    <div>
+                        <h1>Panel de Proyectos</h1>
+                        <p class="subtitle">Gestiona y haz seguimiento a todas las tareas activas</p>
+                    </div>
+                    <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> Nuevo Proyecto</button>
+                </header>
+
+                <div class="view-controls">
+                    <div class="search-bar glass-input">
+                        <i class="fa-solid fa-search"></i>
+                        <input type="text" placeholder="Buscar proyectos...">
+                    </div>
+                    <div class="view-toggles">
+                        <button class="icon-toggle active"><i class="fa-solid fa-kanban"></i></button>
+                        <button class="icon-toggle"><i class="fa-solid fa-list"></i></button>
+                    </div>
+                </div>
+
+                <div class="kanban-board">
+                    <div class="kanban-column glass-panel">
+                        <h3>Por Hacer <span class="badge">3</span></h3>
+                        <div class="kanban-cards">
+                            <div class="card glass-card">
+                                <div class="card-tags">
+                                    <span class="tag tag-brand">Branding</span>
+                                </div>
+                                <h4>Rediseño Acme Corp</h4>
+                                <p>Bocetos iniciales de logo y selección de paleta de colores.</p>
+                                <div class="card-footer">
+                                    <div class="avatars">
+                                        <div class="avatar">JD</div>
+                                    </div>
+                                    <span class="due-date"><i class="fa-regular fa-clock"></i> 24 Oct</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kanban-column glass-panel">
+                        <h3>En Progreso <span class="badge">1</span></h3>
+                        <div class="kanban-cards">
+                            <div class="card glass-card">
+                                <div class="card-tags">
+                                    <span class="tag tag-web">Diseño Web</span>
+                                </div>
+                                <h4>Sitio Web Zephyr</h4>
+                                <p>Wireframes y prototipos UI para la página de aterrizaje.</p>
+                                <div class="card-footer">
+                                    <div class="avatars">
+                                        <div class="avatar">AM</div>
+                                    </div>
+                                    <span class="due-date"><i class="fa-regular fa-clock"></i> 26 Oct</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kanban-column glass-panel">
+                        <h3>Revisión <span class="badge">0</span></h3>
+                        <div class="kanban-cards"></div>
+                    </div>
+                    <div class="kanban-column glass-panel">
+                        <h3>Hecho <span class="badge">2</span></h3>
+                        <div class="kanban-cards">
+                            <!-- Completed items -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Laboratory View -->
+            <section id="laboratory" class="view-section">
+                <header class="section-header">
+                    <div>
+                        <h1>Laboratorio de Diseño</h1>
+                        <p class="subtitle">Sube y gestiona recursos visuales de marca</p>
+                    </div>
+                    <button class="btn btn-primary"><i class="fa-solid fa-upload"></i> Subir Archivos</button>
+                </header>
+                <div class="upload-area glass-panel">
+                    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                    <h3>Arrastra y suelta tus activos aquí</h3>
+                    <p>o haz clic para buscar en tu equipo (SVG, PNG, JPG, AI, EPS)</p>
+                </div>
+                <div class="resources-grid">
+                    <!-- Resource items here -->
+                    <div class="resource-card glass-card">
+                        <div class="resource-preview logo-preview">
+                            <i class="fa-solid fa-bezier-curve"></i>
+                        </div>
+                        <div class="resource-info">
+                            <h4>Brand_Logo_Final.ai</h4>
+                            <span>1.2 MB</span>
+                        </div>
+                    </div>
+                    <div class="resource-card glass-card">
+                        <div class="resource-preview image-preview">
+                            <i class="fa-solid fa-image"></i>
+                        </div>
+                        <div class="resource-info">
+                            <h4>Pattern_BG.png</h4>
+                            <span>4.5 MB</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Finances View -->
+            <section id="finances" class="view-section">
+                <header class="section-header">
+                    <div>
+                        <h1>Finanzas</h1>
+                        <p class="subtitle">Administración Financiera del Estudio</p>
+                    </div>
+                </header>
+
+                <div class="finances-layout compact-finance">
+                    <!-- Secondary Sidebar -->
+                    <div class="finances-sidebar glass-panel">
+                        <nav class="subnav">
+                            <button class="subnav-btn active" data-sub="fin-dashboard"><i
+                                    class="fa-solid fa-chart-pie"></i> Dashboard</button>
+                            <button class="subnav-btn" data-sub="fin-facturas"><i
+                                    class="fa-solid fa-file-invoice-dollar"></i> Facturas</button>
+                            <button class="subnav-btn" data-sub="fin-gastos"><i
+                                    class="fa-solid fa-money-bill-transfer"></i> Gastos y Costos</button>
+                            <button class="subnav-btn" data-sub="fin-precios"><i class="fa-solid fa-tags"></i> Precios y
+                                Ofertas</button>
+                        </nav>
+                    </div>
+
+                    <!-- Content Area -->
+                    <div class="finances-content">
+
+                        <!-- Dashboard Sub-view -->
+                        <div id="fin-dashboard" class="sub-view active">
+                            <div class="dashboard-grid">
+                                <div class="stat-card glass-panel">
+                                    <div class="stat-icon"><i class="fa-solid fa-wallet"></i></div>
+                                    <div class="stat-info">
+                                        <p>Ingresos Totales</p>
+                                        <h3>$24,500.00</h3>
+                                    </div>
+                                </div>
+                                <div class="stat-card glass-panel">
+                                    <div class="stat-icon"><i class="fa-solid fa-receipt"></i></div>
+                                    <div class="stat-info">
+                                        <p>Gastos Operativos</p>
+                                        <h3>$8,300.00</h3>
+                                    </div>
+                                </div>
+                                <div class="stat-card glass-panel">
+                                    <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                    <div class="stat-info">
+                                        <p>Utilidad Bruta (Est.)</p>
+                                        <h3>66.1%</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glass-panel chart-container">
+                                <h3>Resumen de Ventas y Gastos</h3>
+                                <div class="chart-placeholder">
+                                    <span>[ Gráfico Financiero ]</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Facturas Sub-view -->
+                        <div id="fin-facturas" class="sub-view">
+                            <div
+                                style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+                                <h2 style="color: var(--dark-purple);">Facturación</h2>
+                                <button class="btn btn-primary" id="add-invoice-btn"><i class="fa-solid fa-plus"></i>
+                                    Nueva Factura</button>
+                            </div>
+                            <div class="glass-panel recent-invoices">
+                                <h3>Facturas Emitidas</h3>
+                                <ul class="invoice-list" id="main-invoices-list">
+                                    <li><span>INV-001</span> <span>Acme Corp</span> <span
+                                            class="status paid">Pagado</span></li>
+                                    <li><span>INV-002</span> <span>Zephyr</span> <span
+                                            class="status pending">Pendiente</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Gastos Sub-view -->
+                        <div id="fin-gastos" class="sub-view">
+                            <div class="glass-panel tabbed-card">
+                                <div class="tabs-header">
+                                    <button class="tab-btn active" data-tab="tab-fees">Honorarios</button>
+                                    <button class="tab-btn" data-tab="tab-software">Software</button>
+                                    <button class="tab-btn" data-tab="tab-hardware">Hardware</button>
+                                    <button class="tab-btn" data-tab="tab-facilities">Instalaciones</button>
+                                    <button class="tab-btn" data-tab="tab-marketing">Marketing</button>
+                                    <button class="tab-btn" data-tab="tab-providers">Proveedores</button>
+                                </div>
+                                <div class="tabs-body">
+                                    <!-- Honorarios Tab -->
+                                    <div class="tab-content active" id="tab-fees">
+                                        <div class="expenses-list-header">
+                                            <div>
+                                                <h3 style="color: var(--dark-purple);">Honorarios y Nómina</h3>
+                                                <p class="subtitle" style="font-size: 13px;">Costos directos vinculados
+                                                    a colaboradores.</p>
+                                            </div>
+                                        </div>
+                                        <ul class="invoice-list" id="fees-list">
+                                            <!-- Populated by JS -->
+                                        </ul>
+                                    </div>
+
+                                    <!-- Software Tab -->
+                                    <div class="tab-content" id="tab-software">
+                                        <div class="expenses-list-header">
+                                            <div>
+                                                <h3 style="color: var(--dark-purple);">Suscripciones y Cloud</h3>
+                                                <p class="subtitle" style="font-size: 13px;">Gastos operativos por
+                                                    licencias y almacenamiento.</p>
+                                            </div>
+                                            <button class="btn-small add-expense-btn" data-category="software"><i
+                                                    class="fa-solid fa-plus"></i> Nueva Licencia</button>
+                                        </div>
+                                        <ul class="invoice-list" id="software-list">
+                                            <!-- Populated by JS -->
+                                        </ul>
+                                    </div>
+
+                                    <!-- Hardware Tab -->
+                                    <div class="tab-content" id="tab-hardware">
+                                        <div class="expenses-list-header">
+                                            <div>
+                                                <h3 style="color: var(--dark-purple);">Hardware y Depreciación</h3>
+                                                <p class="subtitle" style="font-size: 13px;">Gasto proyectado para
+                                                    renovación de equipo.</p>
+                                            </div>
+                                            <button class="btn-small add-expense-btn" data-category="hardware"><i
+                                                    class="fa-solid fa-plus"></i> Añadir Equipo</button>
+                                        </div>
+                                        <ul class="invoice-list" id="hardware-list">
+                                            <!-- Populated by JS -->
+                                        </ul>
+                                    </div>
+
+                                    <!-- Instalaciones Tab -->
+                                    <div class="tab-content" id="tab-facilities">
+                                        <div class="expenses-list-header">
+                                            <div>
+                                                <h3 style="color: var(--dark-purple);">Oficina e Insumos</h3>
+                                                <p class="subtitle" style="font-size: 13px;">Gastos operativos fijos y
+                                                    recurrentes.</p>
+                                            </div>
+                                            <button class="btn-small add-expense-btn" data-category="facilities"><i
+                                                    class="fa-solid fa-plus"></i> Añadir Gasto</button>
+                                        </div>
+                                        <ul class="invoice-list" id="facilities-list">
+                                            <!-- Populated by JS -->
+                                        </ul>
+                                    </div>
+
+                                    <!-- Marketing Tab -->
+                                    <div class="tab-content" id="tab-marketing">
+                                        <div class="expenses-list-header">
+                                            <div>
+                                                <h3 style="color: var(--dark-purple);">Marketing y Publicidad</h3>
+                                                <p class="subtitle" style="font-size: 13px;">Inversión en pautas
+                                                    publicitarias y branding propio.</p>
+                                            </div>
+                                            <button class="btn-small add-expense-btn" data-category="marketing"><i
+                                                    class="fa-solid fa-plus"></i> Añadir Campaña</button>
+                                        </div>
+                                        <ul class="invoice-list" id="marketing-list">
+                                            <!-- Populated by JS -->
+                                        </ul>
+                                    </div>
+
+                                    <!-- Proveedores Tab -->
+                                    <div class="tab-content" id="tab-providers">
+                                        <div class="expenses-list-header">
+                                            <div>
+                                                <h3 style="color: var(--dark-purple);">Servicios Externos (Pautas)</h3>
+                                                <p class="subtitle" style="font-size: 13px;">Costos directos que se
+                                                    pagan por proyecto.</p>
+                                            </div>
+                                            <button class="btn-small add-expense-btn" data-category="providers"><i
+                                                    class="fa-solid fa-plus"></i> Nuevo Proveedor</button>
+                                        </div>
+                                        <ul class="invoice-list" id="providers-list">
+                                            <!-- Populated by JS -->
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                        <!-- Precios y Ofertas Sub-view -->
+                        <div id="fin-precios" class="sub-view">
+                            <div class="glass-panel pricing-settings">
+                                <div
+                                    style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 5px;">
+                                    <div>
+                                        <h3>Configuración de Precios Globales</h3>
+                                        <p class="subtitle" style="font-size: 13px;">Basado en las finanzas y gastos
+                                            operativos del estudio.</p>
+                                    </div>
+                                </div>
+
+                                <div class="modal-params"
+                                    style="grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px;">
+                                    <div class="input-group">
+                                        <label>Días Operativos (Semana)</label>
+                                        <select id="pricing-op-days" class="glass-input">
+                                            <option value="1">1 Día</option>
+                                            <option value="2">2 Días</option>
+                                            <option value="3">3 Días</option>
+                                            <option value="4">4 Días</option>
+                                            <option value="5" selected>5 Días</option>
+                                            <option value="6">6 Días</option>
+                                            <option value="7">7 Días</option>
+                                        </select>
+                                    </div>
+                                    <div class="input-group">
+                                        <label>Horas Operativas por Día</label>
+                                        <select id="pricing-op-hours" class="glass-input">
+                                            <option value="1">1 Hora</option>
+                                            <option value="2">2 Horas</option>
+                                            <option value="4">4 Horas</option>
+                                            <option value="6">6 Horas</option>
+                                            <option value="8" selected>8 Horas</option>
+                                            <option value="10">10 Horas</option>
+                                            <option value="12">12 Horas</option>
+                                            <option value="24">24 Horas</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Read-only Calculated Fields -->
+                                    <div class="input-group">
+                                        <label>Horas Operativas Mensuales</label>
+                                        <input type="text" id="pricing-monthly-hours" class="glass-input" value="160"
+                                            disabled>
+                                    </div>
+                                    <div class="input-group">
+                                        <label>Costo Operativo por Hora</label>
+                                        <input type="text" id="pricing-cost-ph" class="glass-input" value="$0.00"
+                                            disabled style="color: #ff4757; font-weight: bold;">
+                                    </div>
+                                </div>
+
+                                <div class="expenses-list-header" style="margin-top: 15px;">
+                                    <div>
+                                        <h3 style="color: var(--dark-purple); font-size: 15px;">Impuestos Aplicables
+                                        </h3>
+                                    </div>
+                                    <button class="btn-small" id="add-tax-btn"><i class="fa-solid fa-plus"></i> Añadir
+                                        Impuesto</button>
+                                </div>
+                                <ul class="invoice-list" id="taxes-list" style="margin-top: 5px; margin-bottom: 25px;">
+                                    <!-- Populated by JS -->
+                                </ul>
+
+                                <div class="modal-params"
+                                    style="grid-template-columns: 1fr 1fr; gap: 15px; border-top: 1px solid rgba(0,0,0,0.05); padding-top: 20px;">
+                                    <div class="input-group">
+                                        <label>Margen de Utilidad Deseada (%)</label>
+                                        <p class="subtitle" style="font-size: 11px; margin-bottom: 6px;">Se calcula
+                                            sobre el precio de venta (libre de ISR).</p>
+                                        <input type="number" id="pricing-net-margin" class="glass-input" value="40">
+                                    </div>
+                                    <div class="input-group">
+                                        <label>Precio Sugerido por Hora</label>
+                                        <p class="subtitle" style="font-size: 11px; margin-bottom: 6px;">Facturado con
+                                            margen de utilidad e impuestos.</p>
+                                        <input type="text" id="pricing-final-ph" class="glass-input" value="$0.00"
+                                            disabled
+                                            style="color: var(--primary-green); font-weight: bold; background: var(--dark-purple) !important; text-shadow: 0 0 10px rgba(140,255,25,0.4);">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Offers and Discounts Section -->
+                            <div class="glass-panel" style="margin-top: 20px; padding: 16px;">
+                                <div
+                                    style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px;">
+                                    <div>
+                                        <h3>Ofertas y Descuentos</h3>
+                                        <p class="subtitle" style="font-size: 13px;">Gestiona promociones especiales
+                                            para tus servicios.</p>
+                                    </div>
+                                    <button class="btn btn-primary" id="add-offer-btn"><i class="fa-solid fa-plus"></i>
+                                        Nueva Oferta</button>
+                                </div>
+                                <ul class="invoice-list" id="offers-list">
+                                    <!-- Populated by JS -->
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services View -->
+            <section id="services" class="view-section">
+                <header class="section-header">
+                    <div>
+                        <h1>Servicios y Paquetes</h1>
+                        <p class="subtitle">Gestiona tu catálogo de servicios y esquemas de precios</p>
+                    </div>
+                    <button class="btn btn-primary" id="add-service-btn-header"><i class="fa-solid fa-plus"></i> Nuevo
+                        Servicio/Paquete</button>
+                </header>
+                <div class="dashboard-row" style="grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <!-- Services Panel -->
+                    <div class="table-container glass-panel">
+                        <div class="expenses-list-header" style="margin-bottom: 20px;">
+                            <div>
+                                <h3 style="color: var(--dark-purple);">Servicios Individuales</h3>
+                            </div>
+                            <button class="btn-small" id="add-service-btn"><i class="fa-solid fa-plus"></i> Nuevo
+                                Servicio</button>
+                        </div>
+                        <table class="data-table" id="services-table">
+                            <thead>
+                                <tr>
+                                    <th>Servicio</th>
+                                    <th>Horas</th>
+                                    <th>Costo / Precio</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Populated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Packages Panel -->
+                    <div class="table-container glass-panel">
+                        <div class="expenses-list-header" style="margin-bottom: 20px;">
+                            <div>
+                                <h3 style="color: var(--dark-purple);">Paquetes y Planes</h3>
+                            </div>
+                            <button class="btn-small" id="add-package-btn"><i class="fa-solid fa-plus"></i> Nuevo
+                                Paquete</button>
+                        </div>
+                        <table class="data-table" id="packages-table">
+                            <thead>
+                                <tr>
+                                    <th>Paquete</th>
+                                    <th>Tipo / Pago</th>
+                                    <th>Precio</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Populated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Brands View -->
+            <section id="brands" class="view-section">
+                <header class="section-header">
+                    <div>
+                        <h1>Panel de Marcas</h1>
+                        <p class="subtitle">Gestiona todas las marcas y asígnalas a sus clientes propietarios</p>
+                    </div>
+                    <button class="btn btn-primary" id="add-brand-btn"><i class="fa-solid fa-plus"></i> Añadir
+                        Marca</button>
+                </header>
+                <div class="clients-grid" id="brands-grid">
+                    <div class="client-card glass-panel">
+                        <div class="client-header">
+                            <div class="client-avatar"
+                                style="background: rgba(140,255,25,0.2); color: var(--primary-green);">Z</div>
+                            <div class="client-title">
+                                <h3>Zephyr Tech</h3>
+                                <p>Propietario: Global Corp</p>
+                            </div>
+                            <div class="client-actions">
+                                <button class="edit-brand"><i class="fa-solid fa-pen"></i></button>
+                                <button class="danger delete-brand"><i class="fa-solid fa-trash"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Clients View -->
+            <section id="clients" class="view-section">
+                <header class="section-header">
+                    <div>
+                        <h1>Panel de Clientes</h1>
+                        <p class="subtitle">Gestiona el directorio de clientes y sus marcas asociadas</p>
+                    </div>
+                    <button class="btn btn-primary" id="add-client-btn"><i class="fa-solid fa-user-plus"></i> Añadir
+                        Cliente</button>
+                </header>
+                <div class="clients-grid">
+                    <div class="client-card glass-panel">
+                        <div class="client-header">
+                            <div class="client-avatar">AC</div>
+                            <div class="client-title">
+                                <h3>Acme Corporation</h3>
+                                <p>contacto@acme.com</p>
+                            </div>
+                            <div class="client-actions">
+                                <button class="edit-client"><i class="fa-solid fa-pen"></i></button>
+                                <button class="danger delete-client"><i class="fa-solid fa-trash"></i></button>
+                            </div>
+                        </div>
+                        <div class="client-brands">
+                            <h4>Marcas</h4>
+                            <div class="brands-list">
+                                <span class="brand-badge">Acme Core</span>
+                                <span class="brand-badge">Acme Labs</span>
+                                <button class="btn-small"><i class="fa-solid fa-plus"></i> Añadir</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Workers View -->
+            <section id="workers" class="view-section">
+                <header class="section-header">
+                    <div>
+                        <h1>Panel del Equipo</h1>
+                        <p class="subtitle">Gestiona el personal del estudio y sus roles</p>
+                    </div>
+                    <button class="btn btn-primary"><i class="fa-solid fa-user-plus"></i> Añadir Trabajador</button>
+                </header>
+                <div class="table-container glass-panel">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Rol</th>
+                                <th>Email</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- JS populated -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Settings View -->
+            <section id="settings" class="view-section">
+                <header class="section-header">
+                    <div>
+                        <h1>Configuración</h1>
+                        <p class="subtitle">Configura las preferencias del estudio y las tasas de cambio</p>
+                    </div>
+                </header>
+                <div class="settings-grid">
+                    <div class="settings-group glass-panel">
+                        <h3>Ajustes Generales</h3>
+                        <div class="input-group">
+                            <label>Nombre del Estudio</label>
+                            <input type="text" class="glass-input" id="studio-name-config" value="Brand Maker Studio">
+                        </div>
+                        <div class="input-group">
+                            <label>Moneda Global de la App</label>
+                            <select class="glass-input" id="global-currency-select">
+                                <option value="USD">USD ($)</option>
+                                <option value="MXN" selected>MXN ($)</option>
+                                <option value="EUR">EUR (€)</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary" id="save-settings-btn">Guardar Cambios</button>
+                    </div>
+
+                    <div class="settings-group glass-panel">
+                        <h3>Tasas de Cambio (Relación a Moneda Local)</h3>
+                        <p class="subtitle" style="margin-bottom: 15px;">Define el valor de 1 unidad de esta moneda en
+                            tu moneda local.</p>
+                        <div class="modal-params" style="grid-template-columns: 1fr; gap: 10px; margin-bottom: 0;">
+                            <div class="input-group">
+                                <label>1 USD equivale a:</label>
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <input type="number" id="rate-usd" class="glass-input" value="18.50"
+                                        style="flex: 1;">
+                                    <span class="local-currency-label">MXN</span>
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label>1 EUR equivale a:</label>
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <input type="number" id="rate-eur" class="glass-input" value="20.10"
+                                        style="flex: 1;">
+                                    <span class="local-currency-label">MXN</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-group glass-panel" style="grid-column: 1 / -1;">
+                        <h3>Diccionarios de Datos (Variables Globales)</h3>
+                        <p class="subtitle" style="margin-bottom: 15px;">Añade, edita o elimina las opciones
+                            desplegables de toda la plataforma.</p>
+
+                        <div class="tabbed-card"
+                            style="background: rgba(255,255,255,0.05); border-radius: 12px; border: 1px solid rgba(0,0,0,0.05);">
+                            <div class="tabs-header" style="background: transparent;">
+                                <button class="tab-btn dict-tab-btn active" data-dict="roles">Roles de Equipo</button>
+                                <button class="tab-btn dict-tab-btn" data-dict="access">Niveles de Acceso</button>
+                                <button class="tab-btn dict-tab-btn" data-dict="projectTypes">Tipos de Proyecto</button>
+                                <button class="tab-btn dict-tab-btn" data-dict="expenseCategories">Categorías
+                                    Financieras</button>
+                                <button class="tab-btn dict-tab-btn" data-dict="serviceTypes">Tipos de Servicio</button>
+                                <button class="tab-btn dict-tab-btn" data-dict="deliverableTypes">Entregables</button>
+                                <button class="tab-btn dict-tab-btn" data-dict="packageTypes">Tipos de Paquete</button>
+                            </div>
+                            <div class="tabs-body" style="padding: 20px;">
+                                <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                                    <input type="text" id="new-dict-item-input" class="glass-input"
+                                        placeholder="Añadir nuevo valor..." style="flex: 1;">
+                                    <button class="btn btn-primary" id="add-dict-item-btn"><i
+                                            class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <ul id="dict-items-list" class="invoice-list"
+                                    style="max-height: 250px; overflow-y: auto;">
+                                    <!-- Populated by JS -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-group glass-panel"
+                        style="grid-column: 1 / -1; border-color: rgba(255,50,50,0.2);">
+                        <h3 style="color: #ff4d4d;">Zona de Peligro</h3>
+                        <p>Acciones irreversibles para tu espacio de trabajo.</p>
+                        <button class="btn btn-danger">Eliminar Espacio de Trabajo</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Modal de Tarea -->
+    <div id="task-modal" class="modal-overlay">
+        <div class="modal-container glass-panel">
+            <button class="modal-close" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content">
+                <!-- Columna Izquierda (Amplia) -->
+                <div class="modal-left-col">
+                    <h2 id="modal-task-title" contenteditable="true" class="editable-title">Nombre del Proyecto</h2>
+                    <div class="modal-params">
+                        <!-- Redacted for brevity as it's standard -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Perfil de Trabajador -->
+    <div id="worker-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 800px; max-height: 85vh;">
+            <button class="modal-close" id="close-worker-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" style="display: block; height: auto; overflow-y: auto;">
+                <div class="profile-modal-grid">
+                    <div class="profile-avatar-section">
+                        <div class="avatar-upload-preview">
+                            <i class="fa-solid fa-camera"></i>
+                        </div>
+                        <p class="subtitle" style="font-size: 12px; text-align: center;">Haz clic para subir foto</p>
+                    </div>
+                    <div class="profile-form-section">
+                        <h2 style="margin-bottom: 24px;">Perfil del Colaborador</h2>
+                        <div class="modal-params" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <div class="input-group" style="grid-column: span 2;">
+                                <label>Nombre Completo</label>
+                                <input type="text" id="worker-name-input" class="glass-input"
+                                    placeholder="Nombre completo">
+                            </div>
+                            <div class="input-group" style="grid-column: span 2;">
+                                <label>Correo Electrónico</label>
+                                <input type="email" id="worker-email-input" class="glass-input"
+                                    placeholder="ejemplo@brandmaker.studio">
+                            </div>
+                            <div class="input-group">
+                                <label>Rol / Especialidad</label>
+                                <select id="worker-role-input" class="glass-input dict-populated" data-dict="roles">
+                                    <!-- Populated dynamically -->
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Nivel de Acceso</label>
+                                <select id="worker-access-input" class="glass-input dict-populated" data-dict="access">
+                                    <!-- Populated dynamically -->
+                                </select>
+                            </div>
+                            <div class="input-group" id="worker-commission-group" style="display: none;">
+                                <label>Comisión (%)</label>
+                                <input type="number" id="worker-commission-input" class="glass-input"
+                                    placeholder="Ej. 10">
+                            </div>
+                            <div class="input-group">
+                                <label>Moneda de Cobro</label>
+                                <select id="worker-currency-input" class="glass-input">
+                                    <option value="USD">USD ($)</option>
+                                    <option value="MXN" selected>MXN ($)</option>
+                                    <option value="EUR">EUR (€)</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Tipo de Contrato</label>
+                                <select id="worker-contract-input" class="glass-input">
+                                    <option value="nomina">Nómina (Fijo)</option>
+                                    <option value="proyecto">Por Proyecto (Externo)</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Honorarios por Hora</label>
+                                <div
+                                    style="display: flex; align-items: center; background: rgba(255,255,255,0.3); border-radius: 12px; padding-left: 12px;">
+                                    <span class="currency-prefix" id="hourly-currency-indicator">$</span>
+                                    <input type="number" id="worker-hourly-input" class="glass-input" placeholder="0.00"
+                                        style="background:transparent; border:none;">
+                                </div>
+                            </div>
+                            <div class="input-group" id="worker-salary-group">
+                                <label>Monto de Nómina</label>
+                                <div
+                                    style="display: flex; align-items: center; background: rgba(255,255,255,0.3); border-radius: 12px; padding-left: 12px;">
+                                    <span class="currency-prefix" id="salary-currency-indicator">$</span>
+                                    <input type="number" id="worker-salary-input" class="glass-input" placeholder="0.00"
+                                        style="background:transparent; border:none;">
+                                </div>
+                            </div>
+                            <div class="input-group" id="worker-frequency-group">
+                                <label>Frecuencia de Pago</label>
+                                <select id="worker-frequency-input" class="glass-input">
+                                    <option value="semanal">Semanal</option>
+                                    <option value="quincenal">Quincenal</option>
+                                    <option value="mensual" selected>Mensual</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Estado</label>
+                                <select id="worker-status-input" class="glass-input">
+                                    <option value="Activo">Activo</option>
+                                    <option value="Inactivo">Inactivo</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn" style="background: transparent;" id="cancel-worker-btn">Cancelar</button>
+                    <button class="btn btn-primary" id="save-worker-btn">Guardar Cambios</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Modal de Cliente -->
+    <div id="client-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 800px; max-height: 90vh;">
+            <button class="modal-close" id="close-client-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" style="display: block; height: auto; overflow-y: auto;">
+                <div class="profile-modal-grid">
+                    <div class="profile-avatar-section">
+                        <div class="avatar-upload-preview">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <p class="subtitle" style="font-size: 12px;">Logo / Imagen del Cliente</p>
+                    </div>
+                    <div class="profile-form-section">
+                        <h2 style="margin-bottom: 24px;">Datos del Cliente</h2>
+                        <div class="modal-params" style="grid-template-columns: 1fr 1fr; margin-bottom: 20px;">
+                            <div class="input-group">
+                                <label>Razón Social / Empresa</label>
+                                <input type="text" id="client-name-input" class="glass-input"
+                                    placeholder="Nombre de la empresa">
+                            </div>
+                            <div class="input-group">
+                                <label>Fecha de Ingreso</label>
+                                <input type="date" id="client-date-input" class="glass-input">
+                            </div>
+                            <div class="input-group">
+                                <label>País</label>
+                                <input type="text" id="client-country-input" class="glass-input"
+                                    placeholder="Ej. México">
+                            </div>
+                            <div class="input-group">
+                                <label>Moneda Preferida</label>
+                                <select id="client-currency-input" class="glass-input">
+                                    <option>USD ($)</option>
+                                    <option>MXN ($)</option>
+                                    <option>EUR (€)</option>
+                                </select>
+                            </div>
+                            <div class="input-group" style="grid-column: span 2;">
+                                <label>Marcas Asignadas (Multi-selección)</label>
+                                <select id="client-brands-input" class="glass-input" multiple style="height: 60px;">
+                                    <option value="Acme Core">Acme Core</option>
+                                    <option value="Acme Labs">Acme Labs</option>
+                                    <option value="Zephyr Tech">Zephyr Tech</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-bottom: 16px;">Representantes / Contactos</h3>
+                        <div id="representatives-container" class="checklist">
+                            <!-- JS will populate -->
+                        </div>
+                        <button id="add-rep-btn" class="btn-small" style="margin-top: 10px;"><i
+                                class="fa-solid fa-plus"></i> Añadir Representante</button>
+
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn" style="background: transparent;" id="cancel-client-btn">Cancelar</button>
+                    <button class="btn btn-primary" id="save-client-btn">Guardar Cliente</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Marca -->
+    <div id="brand-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 500px; max-height: auto;">
+            <button class="modal-close" id="close-brand-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" style="display: block; height: auto;">
+                <div class="profile-form-section" style="padding: 40px;">
+                    <h2 style="margin-bottom: 24px;">Detalles de la Marca</h2>
+                    <div class="input-group">
+                        <label>Nombre de la Marca</label>
+                        <input type="text" id="brand-name-input" class="glass-input" placeholder="Ej. Zephyr Tech">
+                    </div>
+                    <div class="input-group">
+                        <label>Cliente Propietario</label>
+                        <select id="brand-owner-input" class="glass-input">
+                            <!-- Populated by JS -->
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-primary" id="save-brand-btn" style="width: 100%;">Guardar Marca</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Servicios -->
+    <div id="service-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 500px; height: auto;">
+            <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content"
+                style="display: block; padding: 30px; height: auto; max-height: 85vh; overflow-y: auto;">
+                <h2 id="service-modal-title" style="margin-bottom: 24px;">Nuevo Servicio</h2>
+                <div class="input-group">
+                    <label>Nombre del Servicio</label>
+                    <input type="text" id="service-name-input" class="glass-input" placeholder="Ej. Diseño Logotipo">
+                </div>
+                <div class="input-group">
+                    <label>Descripción</label>
+                    <textarea id="service-desc-input" class="glass-input" rows="2"
+                        placeholder="Describe brevemente el servicio..."></textarea>
+                </div>
+                <div class="modal-params" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="input-group">
+                        <label>Tipo de Servicio</label>
+                        <select id="service-type-input" class="glass-input dict-populated"
+                            data-dict="serviceTypes"></select>
+                    </div>
+                    <div class="input-group">
+                        <label>Entregables</label>
+                        <select id="service-deliverables-input" class="glass-input dict-populated"
+                            data-dict="deliverableTypes"></select>
+                    </div>
+                    <div class="input-group">
+                        <label>Horas Operativas</label>
+                        <input type="number" id="service-hours-input" class="glass-input" placeholder="0">
+                    </div>
+                </div>
+                <div class="modal-params"
+                    style="grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 10px; opacity: 0.8;">
+                    <div class="input-group">
+                        <label>Costo (Lectura)</label>
+                        <input type="text" id="service-cost-display" class="glass-input" value="$0.00" disabled>
+                    </div>
+                    <div class="input-group">
+                        <label>Precio Sugerido (Lectura)</label>
+                        <input type="text" id="service-price-display" class="glass-input" value="$0.00" disabled>
+                    </div>
+                </div>
+                <div class="modal-footer" style="padding: 20px 0 0 0; border: none; margin-top: 20px;">
+                    <button class="btn btn-primary" id="save-service-btn" style="width: 100%;">Guardar Servicio</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Paquetes -->
+    <div id="package-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 700px; height: auto;">
+            <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content"
+                style="display: block; padding: 30px; height: auto; max-height: 90vh; overflow-y: auto;">
+                <h2 id="package-modal-title" style="margin-bottom: 24px;">Configurar Paquete</h2>
+                <div class="input-group">
+                    <label>Nombre del Paquete</label>
+                    <input type="text" id="package-name-input" class="glass-input"
+                        placeholder="Ej. Brand Identity Pack">
+                </div>
+                <div class="input-group">
+                    <label>Descripción</label>
+                    <textarea id="package-desc-input" class="glass-input" rows="2"
+                        placeholder="¿Qué incluye este paquete?"></textarea>
+                </div>
+
+                <div class="expenses-list-header" style="margin: 20px 0 10px 0;">
+                    <h4 style="color: var(--dark-purple);">Servicios Incluídos</h4>
+                    <select id="package-service-selector" class="glass-input-small" style="width: auto;">
+                        <option value="">Selecciona para añadir...</option>
+                        <!-- Populated by JS -->
+                    </select>
+                </div>
+
+                <div class="table-container"
+                    style="background: rgba(255,255,255,0.1); border-radius: 12px; margin-bottom: 20px;">
+                    <table class="data-table" id="package-items-table" style="font-size: 13px;">
+                        <thead>
+                            <tr>
+                                <th>Servicio</th>
+                                <th style="width: 80px;">Cant.</th>
+                                <th>Costo U.</th>
+                                <th>Precio U.</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="package-items-list">
+                            <!-- Items added here -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="modal-params" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="input-group">
+                        <label>Tipo de Pago</label>
+                        <select id="package-payment-input" class="glass-input">
+                            <option value="Único">Pago Único</option>
+                            <option value="Semanal">Semanal</option>
+                            <option value="Mensual">Mensual</option>
+                            <option value="Trimestral">Trimestral</option>
+                            <option value="Semestral">Semestral</option>
+                            <option value="Anual">Anual</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Tipo de Paquete</label>
+                        <select id="package-type-input" class="glass-input dict-populated"
+                            data-dict="packageTypes"></select>
+                    </div>
+                </div>
+
+                <div class="modal-footer"
+                    style="padding: 20px 0 0 0; border: none; display: flex; justify-content: space-between; align-items: center;">
+                    <div style="text-align: left;">
+                        <small style="opacity: 0.6; display: block;">Total Sugerido:</small>
+                        <h3 id="package-total-display" style="color: var(--primary-green);">$0.00</h3>
+                    </div>
+                    <button class="btn btn-primary" id="save-package-btn" style="padding: 12px 30px;">Guardar
+                        Paquete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Gasto -->
+    <div id="expense-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 500px;">
+            <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" style="display: block; height: auto; padding: 30px;">
+                <h2 id="expense-modal-title" style="margin-bottom: 24px;">Nuevo Gasto</h2>
+                <div class="input-group">
+                    <label>Nombre del Concepto</label>
+                    <input type="text" id="expense-name-input" class="glass-input"
+                        placeholder="Ej. Adobe Creative Cloud">
+                </div>
+                <!-- Hardware specific fields -->
+                <div id="hardware-fields"
+                    style="display: none; border-top: 1px solid rgba(0,0,0,0.05); padding-top: 15px; margin-top: 5px;">
+                    <div class="modal-params" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                        <div class="input-group">
+                            <label>Costo Total (Equipo)</label>
+                            <input type="number" id="hardware-total-cost" class="glass-input" placeholder="0.00">
+                        </div>
+                        <div class="input-group">
+                            <label>Depreciación (Años)</label>
+                            <input type="number" id="hardware-years" class="glass-input" placeholder="Ej. 3" value="3">
+                        </div>
+                    </div>
+                    <p class="subtitle" style="font-size: 11px; margin-top: -10px; margin-bottom: 15px;">El monto
+                        mensual se calculará automáticamente.</p>
+                </div>
+
+                <div class="input-group">
+                    <label id="amount-label">Monto Mensual</label>
+                    <div
+                        style="display: flex; align-items: center; background: rgba(255,255,255,0.3); border-radius: 12px; padding-left: 12px;">
+                        <span class="currency-prefix">$</span>
+                        <input type="number" id="expense-amount-input" class="glass-input" placeholder="0.00"
+                            style="background:transparent; border:none;">
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Moneda</label>
+                    <select id="expense-currency-input" class="glass-input">
+                        <option value="USD">USD ($)</option>
+                        <option value="MXN" selected>MXN ($)</option>
+                        <option value="EUR">EUR (€)</option>
+                    </select>
+                </div>
+                <div class="modal-footer" style="padding: 20px 0 0 0;">
+                    <button class="btn btn-primary" id="save-expense-btn" style="width: 100%;">Guardar Gasto</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Factura -->
+    <div id="invoice-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 600px;">
+            <button class="modal-close" id="close-invoice-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" style="display: block; height: auto; padding: 30px; overflow-y: auto;">
+                <h2 id="invoice-modal-title" style="margin-bottom: 24px;">Crear Factura</h2>
+                <div class="input-group">
+                    <label>Cliente</label>
+                    <select id="invoice-client-input" class="glass-input dict-populated">
+                        <!-- Populated by JS -->
+                    </select>
+                </div>
+                <div class="modal-params" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="input-group">
+                        <label>Fecha Emisión</label>
+                        <input type="date" id="invoice-date-input" class="glass-input">
+                    </div>
+                    <div class="input-group">
+                        <label>Estado</label>
+                        <select id="invoice-status-input" class="glass-input">
+                            <option value="pending">Pendiente</option>
+                            <option value="paid">Pagado</option>
+                        </select>
+                    </div>
+                    <div class="input-group" style="grid-column: span 2;">
+                        <label>Concepto / Servicios</label>
+                        <textarea id="invoice-concept-input" class="glass-input" rows="3"
+                            placeholder="Ej. Diseño de Branding Corporativo..."></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label>Monto</label>
+                        <input type="number" id="invoice-amount-input" class="glass-input" placeholder="0.00">
+                    </div>
+                    <div class="input-group">
+                        <label>Total</label>
+                        <input type="text" id="invoice-total-display" class="glass-input" value="$0.00 MXN" disabled>
+                    </div>
+                </div>
+                <div class="modal-footer" style="padding: 20px 0 0 0; border: none;">
+                    <button class="btn btn-primary" id="save-invoice-btn" style="width: 100%;">Guardar Factura</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal de Impuestos -->
+    <div id="tax-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 400px; height: auto;">
+            <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" style="display: block; padding: 30px; height: auto;">
+                <h2 id="tax-modal-title" style="margin-bottom: 24px;">Añadir Impuesto</h2>
+                <div class="input-group">
+                    <label>Nombre del Impuesto</label>
+                    <input type="text" id="tax-name-input" class="glass-input" placeholder="Ej. IVA, ISR, VAT">
+                </div>
+                <div class="input-group">
+                    <label>Tasa (%)</label>
+                    <input type="number" id="tax-rate-input" class="glass-input" placeholder="Ej. 16" step="0.1">
+                </div>
+                <div class="input-group">
+                    <label>Se aplica a:</label>
+                    <select id="tax-applies-input" class="glass-input">
+                        <option value="total">Precio Total de Venta</option>
+                        <option value="profit">Utilidad Operativa (Neto)</option>
+                    </select>
+                </div>
+                <div class="modal-footer" style="padding: 20px 0 0 0; border: none;">
+                    <button class="btn btn-primary" id="save-tax-btn" style="width: 100%;">Guardar Impuesto</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Ofertas -->
+    <div id="offer-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 500px; height: auto;">
+            <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" style="display: block; padding: 30px; height: auto;">
+                <h2 id="offer-modal-title" style="margin-bottom: 24px;">Nueva Oferta</h2>
+                <div class="input-group">
+                    <label>Nombre de la Oferta</label>
+                    <input type="text" id="offer-name-input" class="glass-input" placeholder="Ej. Cyber Monday 2024">
+                </div>
+                <div class="modal-params" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="input-group">
+                        <label>Descuento</label>
+                        <input type="number" id="offer-discount-input" class="glass-input" placeholder="0.00">
+                    </div>
+                    <div class="input-group">
+                        <label>Tipo</label>
+                        <select id="offer-type-input" class="glass-input">
+                            <option value="percentage">Porcentaje (%)</option>
+                            <option value="amount">Monto Fijo ($)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Servicios Aplicables</label>
+                    <div id="offer-services-container" class="glass-panel"
+                        style="background: rgba(255,255,25,0.1); padding: 10px; max-height: 150px; overflow-y: auto;">
+                        <!-- JS populated with checkboxes -->
+                    </div>
+                </div>
+                <div class="modal-footer" style="padding: 20px 0 0 0; border: none;">
+                    <button class="btn btn-primary" id="save-offer-btn" style="width: 100%;">Guardar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal de Confirmación de Eliminación -->
+    <div id="confirm-modal" class="modal-overlay">
+        <div class="modal-container glass-panel" style="max-width: 400px; height: auto;">
+            <div class="modal-content" style="display: block; padding: 40px; text-align: center;">
+                <div style="font-size: 48px; color: #ff4d4d; margin-bottom: 20px;">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                </div>
+                <h2 id="confirm-title" style="margin-bottom: 15px;">¿Estás seguro?</h2>
+                <p id="confirm-message" class="subtitle" style="margin-bottom: 30px;">Esta acción eliminará el elemento
+                    de forma permanente y no se puede deshacer.</p>
+                <div style="display: flex; gap: 15px;">
+                    <button class="btn" style="flex: 1; background: rgba(0,0,0,0.05);"
+                        id="confirm-cancel-btn">Cancelar</button>
+                    <button class="btn btn-danger" style="flex: 1;" id="confirm-delete-btn">Eliminar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <!-- Firebase SDK -->
+    <script type="importmap">
+        {
+            "imports": {
+                "firebase/app": "https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js",
+                "firebase/firestore": "https://www.gstatic.com/firebasejs/10.12.1/firebase-firestore.js"
+            }
+        }
+    </script>
+
+    <script type="module" src="js/script.js"></script>
+</body>
+
+</html>
