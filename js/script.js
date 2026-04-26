@@ -1743,5 +1743,62 @@ document.addEventListener('DOMContentLoaded', () => {
     renderTaxes();
     renderOffers();
     recalculateGlobalPricing();
+    // --- KANBAN DRAG AND DROP ---
+    function initKanbanDragAndDrop() {
+        const cards = document.querySelectorAll('.kanban-cards .card');
+        const containers = document.querySelectorAll('.kanban-cards');
+        let draggedCard = null;
+
+        cards.forEach(card => {
+            card.addEventListener('dragstart', () => {
+                draggedCard = card;
+                card.classList.add('dragging');
+                setTimeout(() => card.style.display = 'none', 0);
+            });
+
+            card.addEventListener('dragend', () => {
+                card.classList.remove('dragging');
+                card.style.display = 'block';
+                draggedCard = null;
+                updateKanbanBadges();
+            });
+        });
+
+        containers.forEach(container => {
+            container.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                const afterElement = getDragAfterElement(container, e.clientY);
+                if (afterElement == null) {
+                    container.appendChild(draggedCard);
+                } else {
+                    container.insertBefore(draggedCard, afterElement);
+                }
+            });
+        });
+
+        function getDragAfterElement(container, y) {
+            const draggableElements = [...container.querySelectorAll('.card:not(.dragging)')];
+            return draggableElements.reduce((closest, child) => {
+                const box = child.getBoundingClientRect();
+                const offset = y - box.top - box.height / 2;
+                if (offset < 0 && offset > closest.offset) {
+                    return { offset: offset, element: child };
+                } else {
+                    return closest;
+                }
+            }, { offset: Number.NEGATIVE_INFINITY }).element;
+        }
+
+        function updateKanbanBadges() {
+            const columns = document.querySelectorAll('.kanban-column');
+            columns.forEach(col => {
+                const badge = col.querySelector('.badge');
+                const count = col.querySelectorAll('.card').length;
+                if (badge) badge.textContent = count;
+            });
+        }
+    }
+
+    initKanbanDragAndDrop();
     updateCustomSelects();
 });
